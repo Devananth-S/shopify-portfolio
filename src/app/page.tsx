@@ -330,7 +330,7 @@ export default function Home() {
         className="border-t border-white/10 py-24"
       >
         <p className="mb-10 text-sm tracking-[0.2em] text-white/50">
-          FEATURED PROJECT
+          FEATURED PROJECTS
         </p>
 
         <div className="grid items-center gap-12 lg:grid-cols-2">
@@ -401,6 +401,64 @@ export default function Home() {
               </a>
             </div>
           </div>
+        </div>
+
+        <div className="mt-24 rounded-2xl border border-white/10 bg-white/5 p-8 md:p-12">
+          <p className="text-sm tracking-[0.15em] text-white/50">
+            FULL STACK · CUSTOMER ENGAGEMENT
+          </p>
+
+          <h2 className="mt-4 text-4xl font-semibold md:text-6xl">
+            Engage
+            <span className="block text-white/50">
+              Customer Engagement Platform.
+            </span>
+          </h2>
+
+          <p className="mt-8 max-w-2xl leading-8 text-white/60">
+            A campaign platform with an authenticated dashboard, Shopify
+            webhooks, scheduled campaigns and email, SMS, WhatsApp and push
+            notification channels. Containerised with Docker and deployed on
+            Render.
+          </p>
+
+          <div className="mt-8 flex flex-wrap gap-3">
+            {["Python", "FastAPI", "SQLite", "JavaScript", "Docker"].map(
+              (tech) => (
+                <span
+                  key={tech}
+                  className="rounded-full border border-white/15 px-4 py-2 text-xs text-white/60 transition hover:border-white/50 hover:text-white"
+                >
+                  {tech}
+                </span>
+              )
+            )}
+          </div>
+
+          <div className="mt-10 flex flex-wrap gap-4">
+            <a
+              href="https://engage-crm.onrender.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition duration-300 hover:-translate-y-1 hover:scale-105"
+            >
+              Live Demo ↗
+            </a>
+
+            <a
+              href="https://github.com/Devananth-S/Engage-App"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-white/20 px-6 py-3 text-sm transition duration-300 hover:-translate-y-1 hover:bg-white hover:text-black"
+            >
+              View Code ↗
+            </a>
+          </div>
+
+          <p className="mt-6 text-sm text-white/40">
+            Demo login: demo / Demo@2026 (free hosting, first load may take
+            up to a minute)
+          </p>
         </div>
       </section>
 
