@@ -1,21 +1,22 @@
 import Image from "next/image";
 
-const skills = [
-  "Shopify",
-  "Liquid",
-  "Hydrogen",
-  "React",
-  "Next.js",
-  "JavaScript",
-  "TypeScript",
-  "Tailwind CSS",
-  "HTML",
-  "CSS",
-  "jQuery",
-  "AJAX",
-  "Git",
-  "GitHub",
-  "Responsive Design",
+const skillGroups = [
+  {
+    title: "Frontend",
+    items: ["React", "TypeScript", "JavaScript (ES6+)", "Redux", "Redux-Saga", "React Query", "Remix", "Material-UI", "Tailwind CSS", "HTML5", "CSS3", "PWA", "Micro-frontends"],
+  },
+  {
+    title: "Backend & Data",
+    items: ["Node.js", "NestJS", "Express", "MongoDB", "REST APIs", "GraphQL", "WebSockets", "OAuth 2.0 / OIDC", "RBAC"],
+  },
+  {
+    title: "Shopify & Commerce",
+    items: ["Shopify Custom Apps", "Shopify CLI", "Hydrogen", "Liquid", "Storefront API", "Admin API", "Webhooks", "Theme Development"],
+  },
+  {
+    title: "Testing, DevOps & Tools",
+    items: ["Jest", "React Testing Library", "Cypress", "Playwright", "Docker", "GitHub Actions", "Jenkins", "AWS", "Cloudflare Workers", "Webpack", "Git"],
+  },
 ];
 
 const clientProjects = [
@@ -61,7 +62,8 @@ const klocSkills = [
   "Shopify",
   "Hydrogen",
   "React",
-  "Next.js",
+  "Node.js",
+  "Shopify Custom Apps",
   "Remix",
   "Liquid",
   "JavaScript",
@@ -182,20 +184,34 @@ export default function Home() {
         </p>
 
         <h2 className="max-w-4xl text-3xl font-semibold leading-tight md:text-5xl">
-          Shopify-focused frontend developer building responsive,
-          high-performance ecommerce experiences.
+          Full stack developer building reliable, fast web applications
+          from UI to API.
         </h2>
 
         <p className="mt-8 max-w-2xl leading-8 text-white/60">
-          I work with Shopify, Liquid, Hydrogen, React, and modern frontend
-          technologies. My experience includes theme setup, custom
-          development, app integration, design implementation, store
-          customization, and taking ecommerce websites from development
-          to live.
+          7+ years building production web applications. I work across the
+          stack with React, TypeScript, Redux, Node.js, NestJS and MongoDB,
+          and I build Shopify custom apps and headless storefronts with
+          Hydrogen. I care about clean architecture, performance (60%
+          faster load times on past projects), testing and working closely
+          with backend, design and client teams.
         </p>
 
+        <div className="mt-12 grid max-w-3xl grid-cols-3 gap-6">
+          {[
+            ["7+", "Years experience"],
+            ["3", "Companies"],
+            ["60%", "Faster load times"],
+          ].map(([value, label]) => (
+            <div key={label} className="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <p className="text-3xl font-semibold md:text-4xl">{value}</p>
+              <p className="mt-2 text-sm text-white/50">{label}</p>
+            </div>
+          ))}
+        </div>
+
         <p className="mt-4 text-white/50">
-          Based in Bengaluru & Coimbatore, India.
+          Based in Bengaluru & Coimbatore, India · Open to relocation and remote.
         </p>
       </section>
 
@@ -208,14 +224,23 @@ export default function Home() {
           SKILLS
         </p>
 
-        <div className="flex max-w-5xl flex-wrap gap-3">
-          {skills.map((skill) => (
-            <span
-              key={skill}
-              className="rounded-full border border-white/15 px-5 py-3 text-sm text-white/70 transition duration-300 hover:-translate-y-1 hover:border-white/50 hover:bg-white hover:text-black"
-            >
-              {skill}
-            </span>
+        <div className="grid max-w-6xl gap-10 md:grid-cols-2">
+          {skillGroups.map((group) => (
+            <div key={group.title}>
+              <h3 className="mb-4 text-lg font-semibold text-white/80">
+                {group.title}
+              </h3>
+              <div className="flex flex-wrap gap-3">
+                {group.items.map((skill) => (
+                  <span
+                    key={skill}
+                    className="rounded-full border border-white/15 px-4 py-2 text-sm text-white/70 transition duration-300 hover:-translate-y-1 hover:border-white/50 hover:bg-white hover:text-black"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </div>
           ))}
         </div>
       </section>
