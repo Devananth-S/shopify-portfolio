@@ -146,13 +146,13 @@ export default function Home() {
           </span>
 
           <span className="block text-white/50 transition duration-500 hover:text-white">
-            Shopify Developer.
+            Full Stack Developer.
           </span>
         </h1>
 
         <p className="mt-8 max-w-2xl text-lg leading-8 text-white/60">
-          Building modern ecommerce experiences with Shopify, Liquid,
-          Hydrogen, React, and Next.js.
+          Building web applications end to end with React, TypeScript,
+          Node.js, NestJS and MongoDB, plus Shopify apps and headless storefronts.
         </p>
 
         <div className="mt-10 flex flex-wrap gap-4">
@@ -227,15 +227,39 @@ export default function Home() {
         </p>
 
         <div className="space-y-16">
-          {/* KLOC */}
+          {/* Healthfab */}
           <div className="grid gap-4 md:grid-cols-[200px_1fr]">
             <p className="text-sm text-white/50">
-              MAR 2022 — PRESENT
+              SEP 2026 — PRESENT
             </p>
 
             <div>
               <h3 className="text-2xl font-semibold">
-                Shopify Developer
+                Custom Software Engineer (Full Stack)
+              </h3>
+
+              <p className="mt-2 text-white/50">
+                Healthfab Private Limited · Bengaluru, India
+              </p>
+
+              <p className="mt-5 max-w-2xl leading-8 text-white/60">
+                Building a full-stack Shopify app with MoEngage integration
+                using React, Redux, Node.js and NestJS, including an admin
+                dashboard with authentication and a security lock, REST APIs
+                and Jest/React Testing Library tests.
+              </p>
+            </div>
+          </div>
+
+          {/* KLOC */}
+          <div className="grid gap-4 md:grid-cols-[200px_1fr]">
+            <p className="text-sm text-white/50">
+              MAR 2022 — MAY 2026
+            </p>
+
+            <div>
+              <h3 className="text-2xl font-semibold">
+                Software Engineer
               </h3>
 
               <p className="mt-2 text-white/50">
@@ -266,12 +290,12 @@ export default function Home() {
           {/* Manic Media */}
           <div className="grid gap-4 md:grid-cols-[200px_1fr]">
             <p className="text-sm text-white/50">
-              JUL 2019 — FEB 2022
+              JUN 2019 — FEB 2022
             </p>
 
             <div>
               <h3 className="text-2xl font-semibold">
-                Frontend Shopify Developer
+                Junior Software Engineer
               </h3>
 
               <p className="mt-2 text-white/50">
